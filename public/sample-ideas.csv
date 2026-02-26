@@ -1,0 +1,11 @@
+title,description,category,proposedBy,existingData,dataReadiness
+Customer Churn Predictor,"Build ML model to predict customer churn using behavioral signals, payment history, and support tickets. Deploy as real-time scoring API.",forecasting,Sarah Chen,2 years of customer data with churn labels,clean
+Visual Quality Inspector,"Computer vision system for automated defect detection on manufacturing line. Uses transfer learning on existing ResNet backbone.",cv,Marcus Johnson,10k labeled defect images from 3 product lines,partial
+Smart Doc Summarizer,"RAG pipeline to summarize internal R&D documents and generate executive briefs. Integrates with existing document management system.",nlp,Priya Sharma,Internal wiki with 50k+ documents,raw
+Recommendation Engine v2,"Upgrade recommendation system from collaborative filtering to hybrid neural approach. A/B test against current baseline.",recommendation,Alex Rivera,Full user interaction logs and item catalog,production
+Demand Forecasting Hub,"Time-series forecasting for inventory planning across 200+ SKUs. Combine classical ARIMA with neural approaches (N-BEATS).",forecasting,Wei Zhang,3 years of daily sales data per SKU,clean
+AI Code Review Bot,"LLM-powered code review assistant that checks for security vulnerabilities, style issues, and suggests improvements.",generative_ai,Jordan Lee,Historical PR reviews and codebase,raw
+Route Optimizer,"Combinatorial optimization for delivery fleet routing. Minimize fuel costs while meeting time windows.",optimization,Fatima Al-Hassan,GPS traces and delivery schedules for 6 months,partial
+Sentiment Dashboard,"Real-time NLP pipeline for social media sentiment analysis. Track brand perception across platforms.",nlp,Tom Williams,Twitter/Reddit API access configured,none
+Energy Load Balancer,"ML-driven optimization of data center energy consumption. Predict load patterns and pre-cool/heat accordingly.",optimization,Lisa Park,HVAC sensor data from 2 data centers,partial
+Synthetic Data Generator,"Generative AI pipeline to create synthetic training data for rare-event scenarios. Validate statistical fidelity.",generative_ai,Raj Patel,Small labeled datasets for 5 rare-event categories,raw

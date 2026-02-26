@@ -1,0 +1,4 @@
+title,description,category,proposedBy,existingData,dataReadiness
+Fraud Detection Engine,"Real-time ML pipeline to flag suspicious transactions using behavioral patterns and graph analytics.",forecasting,Dana Kim,18 months of labeled transaction data,clean
+Product Image Tagger,"Auto-tag product catalog images with attributes (color, material, style) using fine-tuned vision model.",cv,Sam Ortiz,50k product images with partial labels,partial
+Contract Clause Extractor,"NLP system to parse legal contracts and extract key clauses, obligations, and renewal dates.",nlp,Emily Tran,,none
